@@ -1,9 +1,9 @@
 {
   "username": "janjua07",
-  "fetched_at": "2026-11-30T19:20:23.849861+00:00",
-  "total": 93,
+  "fetched_at": "2026-12-02T02:42:58.469337+00:00",
+  "total": 94,
   "current_streak": 0,
-  "longest_streak": 90,
+  "longest_streak": 91,
   "best_day": {
     "date": "2026-09-01",
     "count": 3,
@@ -1837,6 +1837,16 @@
     },
     {
       "date": "2026-11-30",
+      "count": 1,
+      "level": 4
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-02",
       "count": 0,
       "level": 0
     }
