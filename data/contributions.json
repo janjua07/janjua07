@@ -1,7 +1,7 @@
 {
   "username": "janjua07",
-  "fetched_at": "2027-01-01T15:00:55.285576+00:00",
-  "total": 124,
+  "fetched_at": "2027-01-02T13:48:46.920881+00:00",
+  "total": 125,
   "current_streak": 0,
   "longest_streak": 91,
   "best_day": {
@@ -1857,6 +1857,11 @@
     },
     {
       "date": "2027-01-01",
+      "count": 1,
+      "level": 2
+    },
+    {
+      "date": "2027-01-02",
       "count": 0,
       "level": 0
     }
